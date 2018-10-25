@@ -1,3 +1,3 @@
 **Welcome to the RabDebug wiki!**
 
-Integrated with webhook now.
+Integrated with webhooks now.
